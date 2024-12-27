@@ -1,4 +1,4 @@
-This page discusses two topics - summarizing Threaded Discussions with LLMs and performance analysis of various models.
+This page discusses two topics - summarizing threaded discussions with LLMs and performance analysis of various models.
 
 ## Summarizing Threaded Discussions with LLMs
 
