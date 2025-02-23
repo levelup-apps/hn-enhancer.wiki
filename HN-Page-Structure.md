@@ -6,7 +6,7 @@
         |- <td class="default">
             |- <div>
                 |- <span class="comhead">
-                    |- <a href="user?id=chrisweekly" class="hnuser">chrisweekly</a>
+                    |- <a href="user?id=userID" class="hnuser">userID</a>
                     |- <span> HN companion author comment nav
                     |- <span class="age"> 1 hour ago
                     |- <span class="navs"> root, parent, prev, next
